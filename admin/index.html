@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#312726">
+<title>Leads · Saarah Hanney-Kampos · CENTURY 21 Bravo Realty</title>
+<link rel="icon" href="/assets/img/favicon.png" type="image/png"><link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<style>
+@font-face{font-family:Playfair;font-display:swap;src:url(/assets/fonts/playfair-display-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Playfair;font-style:italic;font-display:swap;src:url(/assets/fonts/playfair-display-latin-400-italic.woff2) format('woff2')}
+@font-face{font-family:Lato;font-display:swap;src:url(/assets/fonts/lato-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Lato;font-weight:700;font-display:swap;src:url(/assets/fonts/lato-latin-700-normal.woff2) format('woff2')}
+:root{--bg:#F7F1EA;--card:#FCF9F5;--ink:#312726;--muted:#6b5a52;--rule:#e2d5c8;--acc:#76594C;--on:#FCF9F5;--soft:#eeddcf;--night:#312726;--nink:#F7F1EA;--hot:#A4442F;--ok:#3f7a48;--okbg:#e6f1e3;--warnbg:#f8e5da;--serif:Playfair,Georgia,serif;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#1c1615;--card:#2a211f;--ink:#F4EAE0;--muted:#bda99b;--rule:#463933;--acc:#DEC9B8;--on:#312726;--soft:#3b2f2a;--night:#120e0d;--hot:#c65a42;--ok:#7cb886;--okbg:#1f2f21;--warnbg:#46291f;color-scheme:dark}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Lato,system-ui,sans-serif;-webkit-font-smoothing:antialiased;padding-bottom:env(safe-area-inset-bottom)}
+button,input,select,textarea{font:inherit;color:inherit}button{background:none;border:0;cursor:pointer;text-align:left}a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.15}:focus-visible{outline:2px solid var(--acc);outline-offset:2px}[hidden]{display:none!important}
+.wrap{max-width:860px;margin:0 auto;padding:0 18px}
+.bar{position:sticky;top:0;z-index:5;background:var(--night);color:var(--nink);padding:calc(12px + env(safe-area-inset-top)) 0 12px}.bar .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px}.bar h1{font-size:23px}.bar small{display:block;font-size:13px;opacity:.75}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:24px;border:1px solid var(--acc);background:var(--acc);color:var(--on);font-weight:700;font-size:15px;text-decoration:none;white-space:nowrap}
+.btn.g{background:transparent;color:var(--ink);border-color:var(--rule);font-weight:400}.bar .btn.g{color:var(--nink);border-color:rgba(255,255,255,.25);min-height:40px;padding:0 14px}.btn.on{background:var(--ok);border-color:var(--ok);color:var(--card)}.btn.del{background:transparent;border-color:transparent;color:var(--hot);padding:0}
+.tabs{display:flex;gap:6px;margin:16px 0 12px;overflow-x:auto;scrollbar-width:none}.tab{flex:none;border:1px solid var(--rule);background:var(--card);border-radius:22px;padding:10px 17px}.tab[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+input,select,textarea{width:100%;background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:11px 14px;min-height:46px}
+.today{display:flex;width:100%;justify-content:space-between;align-items:center;gap:12px;background:var(--night);color:var(--nink);border:1px solid var(--rule);border-radius:16px;padding:16px 20px;margin:14px 0}.today b{display:block;font:400 22px/1.2 var(--serif)}.today span span{font-size:15px;opacity:.85}.today i{font-style:normal;font-size:26px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}.stat{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:14px 16px}.stat b{display:block;font:400 34px/1 var(--serif);margin-bottom:5px}.stat span{display:block;font-size:14.5px;color:var(--muted)}button.stat:hover{border-color:var(--acc)}
+.ctl{display:grid;grid-template-columns:1fr 1fr auto;gap:8px;margin-bottom:12px}
+.list{display:grid;gap:8px;padding-bottom:40px}.lead{display:block;width:100%;background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:14px 16px}.lead:hover{border-color:var(--acc)}.lead .t{display:flex;justify-content:space-between;gap:10px;align-items:baseline}.lead b{font:400 22px/1.2 var(--serif)}.lead time,.sub{font-size:14.5px;color:var(--muted)}.lead.win{background:var(--okbg);border-color:var(--ok)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.chip{border-radius:20px;padding:3px 11px;font-size:13.5px;background:var(--soft)}.chip.hot{background:var(--hot);color:#fff}.chip.ok{background:var(--ok);color:var(--card)}.chip.stop{background:var(--warnbg);color:var(--hot);font-weight:700}
+.trow{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:10px 12px 10px 16px}.trow>button:first-child{flex:1;min-width:0}.trow b{display:block;font-size:17px}.trow small{display:block;color:var(--muted);font-size:14.5px}.trow.done{opacity:.65}
+.empty{color:var(--muted);text-align:center;padding:44px 10px}.h{font-size:26px;margin:26px 0 10px}.p{color:var(--muted);margin-bottom:12px;max-width:44em}
+.sheet{position:fixed;inset:0;background:rgba(20,14,12,.5);z-index:20;display:none}.sheet.on{display:block}.panel{position:absolute;right:0;top:0;bottom:0;width:min(580px,100%);background:var(--bg);overflow:auto;padding-bottom:50px;overscroll-behavior:contain}
+.head{position:sticky;top:0;z-index:2;background:var(--night);color:var(--nink);padding:calc(16px + env(safe-area-inset-top)) 20px 16px;display:flex;justify-content:space-between;gap:12px}.head h2{font-size:30px}.head p{font-size:14.5px;opacity:.8;margin-top:3px}.x{font-size:30px;line-height:1;width:44px;height:44px;text-align:center;flex:none}
+.panel section{padding:22px 20px 0}.panel h3{font-size:22px;margin-bottom:10px}.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.kv{display:grid;grid-template-columns:minmax(110px,38%) 1fr;gap:8px 14px}.kv span:nth-child(odd){color:var(--muted)}
+.msg{border:1px solid var(--rule);background:var(--card);border-radius:14px;padding:14px 16px;margin-bottom:10px}.msg .mh{display:flex;justify-content:space-between;align-items:center;gap:10px;font-weight:700;margin-bottom:6px}.msg p{white-space:pre-wrap}.msg.sent>p{opacity:.6}.tick{font-size:14.5px;font-weight:400;color:var(--muted);padding:8px 0}.tick.y{color:var(--ok);font-weight:700}
+.via{display:flex;flex-wrap:wrap;gap:8px}.via button{border:1px solid var(--rule);background:var(--card);border-radius:22px;padding:9px 16px}.via button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--on);font-weight:700}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.steps button{border:1px solid var(--rule);background:var(--card);border-radius:12px;padding:11px 6px;text-align:center;font-size:15px;min-height:62px}.steps button small{display:block;color:inherit;opacity:.8;font-size:13px}.steps button[aria-pressed=true]{background:var(--ok);border-color:var(--ok);color:var(--card);font-weight:700}
+.jn{list-style:none}.jn li{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--rule);padding:9px 0;color:var(--muted)}.jn li.y{color:var(--ink)}.jn li.y span:first-child:before{content:"✓ ";color:var(--ok);font-weight:700}
+.stopbox{background:var(--warnbg);border-radius:14px;padding:16px 18px}.stopbox b{display:block;color:var(--hot);margin-bottom:4px}.qa{border-top:1px solid var(--rule);padding:10px 0}.qa span{display:block;color:var(--muted);font-size:14.5px}
+.fun{background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:8px 18px}.fr{display:grid;grid-template-columns:150px 1fr 90px;gap:14px;align-items:center;padding:12px 0;border-top:1px solid var(--rule)}.fr:first-child{border:0}.fr i{height:12px;border-radius:6px;background:var(--soft);overflow:hidden}.fr i u{display:block;height:100%;background:var(--acc);border-radius:6px}.fr b{font:400 24px/1 var(--serif)}.fr small{color:var(--muted);font-size:14px}
+.tw{overflow-x:auto;background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:4px 18px}table{width:100%;border-collapse:collapse}th,td{text-align:right;padding:11px 0 11px 14px;border-top:1px solid var(--rule);font-variant-numeric:tabular-nums}th{border:0;color:var(--muted);font-weight:400;font-size:14.5px}th:first-child,td:first-child{text-align:left;padding-left:0}
+.lk{display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:1px solid var(--rule);padding:12px 0}.lk div{min-width:0}.lk b{display:block}.lk span{display:block;color:var(--muted);font-size:14.5px}.lk code{display:block;font-size:13px;color:var(--muted);word-break:break-all;margin-top:3px}
+.login{min-height:100svh;background:var(--night);color:var(--nink);display:grid;place-content:center;padding:20px;text-align:center}.login img{width:220px;margin:0 auto 34px}.login h1{font-size:44px;margin:0 auto 14px;max-width:9em}.login h1 em{color:#DEC9B8}.login p{opacity:.8;margin-bottom:24px}.login input{color:#312726;background:#FCF9F5;text-align:center;font-size:22px;letter-spacing:.25em;margin-bottom:12px}.login .btn{width:100%;background:#DEC9B8;color:#312726;border-color:#DEC9B8;min-height:52px}.login .err{color:#ffb9a4;min-height:26px;margin:10px 0 0;opacity:1}
+.toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:11px 20px;border-radius:22px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:40}.toast.on{opacity:1}
+#fn.xf,#fn .xf{--xf-ink:var(--ink);--xf-panel:var(--card);--xf-line:var(--rule);--xf-muted:var(--muted);--xf-accent:var(--acc);--xf-bg:var(--bg);--xf-display:var(--serif);--xf-mono:Lato,sans-serif}
+#fn .xf-r.worst{background:var(--soft)}
+@media(max-width:560px){.stats{grid-template-columns:1fr 1fr}.ctl{grid-template-columns:1fr 1fr}.ctl .btn{grid-column:1/-1}.fr{grid-template-columns:96px 1fr 72px;gap:10px}.steps{grid-template-columns:1fr 1fr}.bar h1{font-size:18px}.bar .btn.g{padding:0 11px;font-size:14px}.tabs{gap:4px;justify-content:space-between}.tab{padding:10px 11px;font-size:15px}.trow .btn{padding:0 14px}}
+</style>
+</head>
+<body>
+<main id="app"></main><div class="sheet" id="sheet"><div class="panel" id="panel" role="dialog" aria-modal="true"></div></div><div class="toast" id="toast" role="status"></div>
+<script src="/data.js"></script>
+<script src="/assets/xplr/xplr-funnel.js"></script>
+<script>
+/* Saarah's admin. Layout and follow-up flow adapted from the Kayla Bundy admin (XPLR Quiz Funnel), rebuilt for a realtor's pipeline. */
+(function(){
+"use strict";
+const D = window.SHK, A = D.agent, app = document.getElementById("app"), panel = document.getElementById("panel"), sheet = document.getElementById("sheet"), $ = id => document.getElementById(id);
+const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ses = { get(k){ try { return sessionStorage.getItem(k) || ""; } catch(e){ return ""; } }, set(k, v){ try { v ? sessionStorage.setItem(k, v) : sessionStorage.removeItem(k); } catch(e){} } };
+const loc = { get(k){ try { return localStorage.getItem(k) || ""; } catch(e){ return ""; } }, set(k, v){ try { localStorage.setItem(k, v); } catch(e){} } };
+let pin = ses.get("shk-pin"), leads = [], seen = loc.get("shk-seen"), view = { tab:"leads", texting:false, range:"all", filter:"", find:"" }, open = null, back = null, arm = false;
+loc.set("xplr-notrack", "1");
+
+async function api(body){ const r = await fetch("/.netlify/functions/leads", { method:"POST", headers:{ "Content-Type":"application/json" }, body: JSON.stringify(Object.assign({ pin }, body || {})) }); const j = await r.json().catch(() => ({})); if (!r.ok) throw new Error(j.error || "Something went wrong"); return j; }
+const toast = m => { const t = $("toast"); t.textContent = m; t.classList.add("on"); setTimeout(() => t.classList.remove("on"), 1900); };
+const first = v => (Array.isArray(v) ? v[0] : v) || "", ev = l => l.events || {}, res = l => l.result || {}, tags = l => l.tags || [];
+const name1 = l => String(l.name || "").trim().split(/\s+/)[0] || "", digits = l => String(l.phone || "").replace(/\D/g, "").slice(-10);
+const opt = (q, id) => { const o = ((D.questions[q] || {}).opts || []).find(x => x[0] === id); return o ? o[1] : ""; };
+const lab = (list, id) => (D.ui[list].find(x => x[0] === id) || ["", ""])[1];
+const area = id => (D.areas.find(a => a.id === id) || {}).name || "";
+const PATH = { buy:"Buying", sell:"Selling", both:"Selling and buying" };
+const fmt = iso => new Date(iso).toLocaleDateString("en-CA", { month:"short", day:"numeric" }) + ", " + new Date(iso).toLocaleTimeString("en-CA", { hour:"numeric", minute:"2-digit" });
+const ago = iso => { const m = (Date.now() - new Date(iso)) / 6e4; return m < 60 ? Math.max(1, Math.round(m)) + " min ago" : m < 1440 ? Math.round(m / 60) + " h ago" : m < 20160 ? Math.round(m / 1440) + " d ago" : new Date(iso).toLocaleDateString("en-CA", { month:"short", day:"numeric" }); };
+const money = n => "$" + Math.round(n).toLocaleString("en-CA");
+
+/* ---- who is hot, and where each lead is ---- */
+const signed = l => l.agent === "signed";
+const raised = l => ev(l).eval_click || ev(l).book_click || ev(l).text_click || ev(l).call_click || ev(l).dm_click;          // reached out from the results page
+const heat = l => signed(l) ? "" : (tags(l).includes("Hot") || raised(l)) ? "Hot" : tags(l).includes("Warm") ? "Warm" : "Nurture";
+const rank = l => ({ Hot:0, Warm:1, Nurture:2 })[heat(l)] ?? 3;
+const why = l => { const w = []; if (ev(l).eval_click) w.push("asked for a home value report"); if (ev(l).book_click) w.push("opened your booking page"); if (ev(l).text_click) w.push("tapped Text"); if (ev(l).call_click) w.push("tapped Call"); if (ev(l).dm_click) w.push("tapped DM"); if (l.when === "w3") w.push("wants to move within 3 months"); if (l.mort === "yes") w.push("pre-approved"); if (l.mort === "cash") w.push("no mortgage needed"); return w; };
+const stage = l => signed(l) ? "stop" : l.closed_at ? "closed" : l.client_at ? "client" : l.lost_at ? "lost" : l.booked_at ? "booked" : l.followed_at ? "followed" : "new";
+const STAGE = { stop:["Do not contact","stop"], closed:["Deal closed","ok"], client:["Client","ok"], booked:["Call booked","ok"], followed:["Followed up",""], lost:["Not going ahead",""], new:["Needs a follow-up",""] };
+const need = l => stage(l) === "new";
+const qualified = l => !signed(l) && (l.path === "sell" ? ["w3","w6"].includes(l.when) : ["w3","w6"].includes(l.when) && l.mort !== "no");
+const line = l => { const p = l.picks || {}; return (l.path === "sell" ? [PATH.sell, opt("s_kind", first(p.s_kind)).replace(/^An? /, ""), opt("s_where", first(p.s_where))] : [PATH[l.path], area((res(l).areas || [])[0]), opt("b_price", first(p.b_price))]).filter(Boolean).join(" · "); };
+const inRange = iso => { if (view.range === "all") return true; const t = new Date(iso), d = new Date(); d.setHours(0,0,0,0); return view.range === "today" ? t >= d : t >= new Date(d - (Number(view.range) - 1) * 864e5); };
+
+/* ---- the first message, in the language they used. Edit the wording here. ---- */
+function script(l){
+  const n = name1(l), FR = l.lang === "fr", a = area((res(l).areas || [])[0]) || "Calgary", v = ev(l).eval_click, slow = heat(l) === "Nurture"; let m;
+  if (l.path === "sell") m = FR ? `Bonjour ${n}, c’est Saarah. J’ai vos résultats ici. ${v ? "Je commence votre rapport de valeur. C’est quelle adresse ?" : "Voulez-vous que je prépare votre vrai chiffre ? Il me faut seulement l’adresse."}`
+    : `Hey ${n}, it’s Saarah! I’ve got your quiz results here. ${v ? "I’m starting your home value report. What’s the address?" : "Want me to pull your real number? I just need the address."}`;
+  else if (l.path === "both") m = FR ? `Bonjour ${n}, c’est Saarah. J’ai vos résultats ici. Coordonner les deux, c’est ce que je planifie avec le plus de soin. Qu’est-ce qui vous inquiète le plus dans tout ça ?`
+    : `Hey ${n}, it’s Saarah! I’ve got your quiz results here. Lining up both moves is the part I plan most carefully. What’s worrying you most about it?`;
+  else if (slow) m = FR ? `Bonjour ${n}, c’est Saarah. J’ai vos résultats ici. Rien ne presse. Voulez-vous que je vous envoie ce qui sort à ${a} ?`
+    : `Hey ${n}, it’s Saarah! I’ve got your quiz results here. No rush at all. Want me to send you what comes up in ${a}?`;
+  else m = FR ? `Bonjour ${n}, c’est Saarah. J’ai vos résultats ici, et ${a}, c’est par là que je commencerais. Est-ce que ça vous parle, ou aviez-vous un autre quartier en tête ?`
+    : `Hey ${n}, it’s Saarah! I’ve got your quiz results here, and ${a} is where I’d start. Does that feel right, or did you have somewhere else in mind?`;
+  return FR ? m.replace(/ ([?!;])/g, "\u202f$1").replace(/ :/g, "\u00a0:") : m;
+}
+const sms = (l, t) => "sms:" + String(l.phone).replace(/[^\d+]/g, "") + "?&body=" + encodeURIComponent(t);
+const mail = (l, t) => "mailto:" + encodeURIComponent(l.email).replace("%40", "@") + "?subject=" + encodeURIComponent(l.lang === "fr" ? "Vos résultats de quiz" : "Your quiz results") + "&body=" + encodeURIComponent(t + "\n\nSaarah Hanney-Kampos\n" + (l.lang === "fr" ? "Conseillère immobilière" : "Real Estate Advisor") + ", CENTURY 21 Bravo Realty\n" + A.phone);
+
+/* ---- login ---- */
+function login(err){
+  app.innerHTML = `<div class="login"><form id="lf"><img src="${(window.SHK_IMG && SHK_IMG.logo) || "/assets/img/logo.png"}" alt="Open Door Real Estate"><h1>Let’s make some <em>money, honey.</em></h1><p>${A.name}, ${A.broker}</p><input id="pin" type="password" inputmode="numeric" autocomplete="current-password" aria-label="PIN" placeholder="PIN"><button class="btn">Open the door</button><p class="err" role="alert">${esc(err || "")}</p></form></div>`;
+  $("lf").onsubmit = async e => { e.preventDefault(); pin = $("pin").value.trim(); try { await load(); ses.set("shk-pin", pin); } catch (x) { pin = ""; login(x.message); } }; $("pin").focus();
+}
+async function load(){ const j = await api(); leads = (j.leads || []).sort((a, b) => b.created_at.localeCompare(a.created_at)); if (leads[0]) loc.set("shk-seen", leads[0].created_at); draw(); }
+
+/* ---- screens ---- */
+const STATS = {
+  hot:["Hot leads", l => heat(l) === "Hot" && !["closed","lost"].includes(stage(l)), "Moving soon and able to act, or already reached out to you. Start here.", l => why(l).join(", ")],
+  need:["Need a follow-up", need, "Nobody has messaged them yet."],
+  fresh:["New since your last visit", l => l.created_at > (seen || "")],
+  value:["Asked for a home value report", l => !!ev(l).eval_click, "You promised these in 24 to 48 hours.", l => "Asked " + ago(ev(l).eval_click)],
+  booked:["Calls booked", l => !!l.booked_at, "You mark these yourself on each lead once the call’s in your calendar.", l => "Booked " + fmt(l.booked_at)],
+  all:["All leads", () => true]
+};
+const chips = l => { const s = stage(l), t = tags(l).filter(x => ["FR","Relocator","New build","Needs lender"].includes(x)); return `<div class="chips">${heat(l) ? `<span class="chip ${heat(l) === "Hot" ? "hot" : ""}">${heat(l)}</span>` : ""}<span class="chip ${STAGE[s][1]}">${STAGE[s][0]}</span>${t.map(x => `<span class="chip">${x === "FR" ? "French" : x}</span>`).join("")}</div>`; };
+const row = (l, det) => `<button class="lead ${["client","closed"].includes(stage(l)) ? "win" : ""}" data-id="${esc(l.id)}"><span class="t"><b>${esc(l.name)}</b><time>${l.created_at > (seen || "") && seen ? "New, " : ""}${ago(l.created_at)}</time></span><span class="sub">${esc(line(l))}</span>${det ? `<span class="sub" style="display:block;color:var(--ink)">${esc(det)}</span>` : ""}${chips(l)}</button>`;
+const wire = el => el.querySelectorAll("[data-id]").forEach(b => b.onclick = () => lead(b.dataset.id));
+const list = a => a.length ? a.map(l => row(l)).join("") : `<p class="empty">Nobody here yet.</p>`;
+const queue = () => leads.filter(l => !signed(l) && !["client","closed","lost"].includes(stage(l))).filter((l, i, a) => a.findIndex(x => (digits(x) || x.email) === (digits(l) || l.email)) === i).sort((a, b) => rank(a) - rank(b) || b.created_at.localeCompare(a.created_at));
+const FILT = [["","Everyone"],["Hot","Hot"],["Warm","Warm"],["Nurture","Nurture"],["new","Needs a follow-up"],["followed","Followed up"],["booked","Call booked"],["client","Clients"],["sell","Sellers"],["buy","Buyers"],["both","Selling and buying"],["French","French"],["Relocator","Relocators"],["Needs lender","Needs a lender"],["New build","New build"],["stop","Has an agent"]];
+const pass = l => { const f = view.filter; return inRange(l.created_at) && (!f || heat(l) === f || stage(l) === f || l.path === f || tags(l).includes(f === "French" ? "FR" : f)); };
+
+function draw(){
+  const T = [["leads","Leads"],["clients","Clients"],["results","Results"],["funnel","Funnel"],["links","Links"]];
+  app.innerHTML = `<div class="bar"><div class="wrap"><div><h1>${A.name}</h1><small>${A.broker}</small></div><div style="display:flex;gap:6px"><button class="btn g" id="rf">Refresh</button><button class="btn g" id="out">Sign out</button></div></div></div>
+  <div class="wrap"><div class="tabs" role="tablist">${T.map(([k, t]) => `<button class="tab" role="tab" data-t="${k}" aria-selected="${view.tab === k}">${t}</button>`).join("")}</div>
+  <input type="search" id="find" placeholder="Search a name, phone number or email" aria-label="Search everyone" value="${esc(view.find)}"><div class="list" id="found" style="margin-top:12px" hidden></div><div id="body"></div></div>`;
+  app.querySelectorAll("[data-t]").forEach(b => b.onclick = () => { view.tab = b.dataset.t; view.texting = false; view.find = ""; draw(); window.scrollTo(0, 0); });
+  $("rf").onclick = () => load().then(() => toast("Up to date")).catch(e => toast(e.message)); $("out").onclick = () => { ses.set("shk-pin", ""); pin = ""; login(); };
+  const find = () => { const q = view.find.trim().toLowerCase(), plain = x => String(x || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""), d = q.replace(/\D/g, ""), num = /^[\d\s().+-]+$/.test(q); $("body").hidden = !!q; $("found").hidden = !q; if (!q) return;
+    $("found").innerHTML = list(leads.filter(l => num ? d && String(l.phone || "").replace(/\D/g, "").includes(d.length === 11 && d[0] === "1" ? d.slice(1) : d) : plain(q).split(/\s+/).every(w => plain(l.name + " " + (l.email || "")).includes(w)))); wire($("found")); };
+  $("find").oninput = e => { view.find = e.target.value; find(); };
+  ({ leads: tabLeads, clients: tabClients, results: tabResults, funnel: tabFunnel, links: tabLinks })[view.tab]($("body")); find();
+}
+function tabLeads(el){
+  const q = queue(), left = q.filter(need).length;
+  if (view.texting) {
+    el.innerHTML = `<button class="today" id="tx"><span><b>Back to all leads</b><span>Hottest first. Tap Text or Email and the message opens typed in. It ticks them off for you.</span></span><i>×</i></button><div class="list">${q.length ? q.map(l => { const done = !need(l); return `<div class="trow ${done ? "done" : ""}"><button data-id="${esc(l.id)}"><b>${esc(l.name)}</b><small>${heat(l)} · ${esc(line(l))}</small><small>${done ? "Followed up " + ago(l.followed_at) : why(l).length ? esc(why(l)[0][0].toUpperCase() + why(l)[0].slice(1)) : "Came in " + ago(l.created_at)}</small></button>${done ? `<span class="chip ok">✓ Done</span>` : `<a class="btn" data-text="${esc(l.id)}" data-v="${l.phone ? "text" : "email"}" href="${esc(l.phone ? sms(l, script(l)) : mail(l, script(l)))}">${l.phone ? "Text" : "Email"}</a>`}</div>`; }).join("") : `<p class="empty">Nobody to message right now.</p>`}</div>`;
+    el.querySelectorAll("[data-text]").forEach(a => a.onclick = () => setTimeout(() => act(a.dataset.text, { action:"sent", n:1, on:true, via:a.dataset.v }), 600));
+  } else {
+    el.innerHTML = `${q.length ? `<button class="today" id="tx"><span><b>${left ? `${left} to message` : "All caught up"}</b><span>${left ? "Hottest first, message already written" : "See everyone you’ve messaged"}</span></span><i>›</i></button>` : ""}
+      <div class="stats">${Object.entries(STATS).map(([k, s]) => `<button class="stat" data-s="${k}"><b>${leads.filter(s[1]).length}</b><span>${s[0]}</span></button>`).join("")}</div>
+      <div class="ctl"><select id="rg" aria-label="Dates">${[["all","All time"],["today","Today"],["7","Last 7 days"],["30","Last 30 days"]].map(([v, t]) => `<option value="${v}" ${view.range === v ? "selected" : ""}>${t}</option>`).join("")}</select><select id="fl" aria-label="Filter">${FILT.map(([v, t]) => `<option value="${v}" ${view.filter === v ? "selected" : ""}>${t}</option>`).join("")}</select><button class="btn g" id="csv">Export CSV</button></div>
+      <div class="list">${list(leads.filter(pass))}</div>`;
+    $("rg").onchange = e => { view.range = e.target.value; draw(); }; $("fl").onchange = e => { view.filter = e.target.value; draw(); }; $("csv").onclick = csv;
+    el.querySelectorAll("[data-s]").forEach(b => b.onclick = () => { const s = STATS[b.dataset.s]; who(s[0], leads.filter(s[1]), s[2], s[3]); });
+  }
+  if ($("tx")) $("tx").onclick = () => { view.texting = !view.texting; draw(); window.scrollTo(0, 0); }; wire(el);
+}
+function who(title, ls, note, det){
+  const again = () => who(title, ls.map(l => leads.find(x => x.id === l.id)).filter(Boolean), note, det); open = null; back = null;
+  panel.innerHTML = `<div class="head"><div><h2>${esc(title)}</h2><p>${ls.length} ${ls.length === 1 ? "person" : "people"}</p></div><button class="x" aria-label="Close">×</button></div><section>${note ? `<p class="p">${esc(note)}</p>` : ""}<div class="list">${ls.length ? ls.slice().sort((a, b) => rank(a) - rank(b)).map(l => row(l, det && det(l))).join("") : `<p class="empty">Nobody here yet.</p>`}</div></section>`;
+  sheet.classList.add("on"); panel.scrollTop = 0; panel.querySelector(".x").onclick = shut; panel.querySelectorAll("[data-id]").forEach(b => b.onclick = () => { lead(b.dataset.id); back = again; });
+}
+function shut(){ if (open && back) { const b = back; b(); return; } sheet.classList.remove("on"); open = back = null; arm = false; }
+sheet.onclick = e => { if (e.target === sheet) { back = null; shut(); } }; addEventListener("keydown", e => { if (e.key === "Escape") shut(); });
+
+function tabClients(el){
+  const g = [["Calls booked", l => stage(l) === "booked", "Mark them as a client once the paperwork’s signed."],["Clients", l => stage(l) === "client", "Working with you now."],["Deals closed", l => stage(l) === "closed", "Bought or sold with you."]];
+  const won = leads.filter(l => l.closed_at), vol = won.reduce((a, l) => a + (l.deal_price || 0), 0);
+  el.innerHTML = `<div class="stats">${g.map(([t, f]) => `<div class="stat"><b>${leads.filter(f).length}</b><span>${t}</span></div>`).join("")}</div>${vol ? `<p class="p">${money(vol)} in homes bought or sold by people who came from the quiz.</p>` : ""}${g.map(([t, f, n]) => `<h2 class="h">${t}</h2><p class="p">${n}</p><div class="list" style="padding-bottom:0">${list(leads.filter(f))}</div>`).join("")}<div style="height:40px"></div>`; wire(el);
+}
+function tabResults(el){
+  const ls = leads.filter(l => inRange(l.created_at)), c = f => ls.filter(f).length, n = ls.length;
+  const S = [["Leads", n],["Free to talk", c(l => !signed(l))],["Qualified", c(qualified)],["Followed up", c(l => l.followed_at)],["Calls booked", c(l => l.booked_at || l.client_at || l.closed_at)],["Clients", c(l => l.client_at || l.closed_at)],["Deals closed", c(l => l.closed_at)]];
+  const tm = ls.filter(l => l.followed_at).map(l => new Date(l.followed_at) - new Date(l.created_at)).sort((a, b) => a - b), med = tm.length ? tm[Math.floor((tm.length - 1) / 2)] : 0, src = {}; ls.forEach(l => { const k = l.source || "direct"; (src[k] = src[k] || []).push(l); });
+  el.innerHTML = `<h2 class="h">Is it working?</h2><p class="p">From a finished quiz to a closed deal. Calls, clients and deals count once you mark them on the lead.</p><div class="ctl" style="grid-template-columns:minmax(0,260px)"><select id="rg" aria-label="Dates">${[["all","All time"],["today","Today"],["7","Last 7 days"],["30","Last 30 days"]].map(([v, t]) => `<option value="${v}" ${view.range === v ? "selected" : ""}>${t}</option>`).join("")}</select></div>
+    <div class="fun">${S.map(([t, v]) => `<div class="fr"><span>${t}</span><i><u style="width:${n ? v / n * 100 : 0}%"></u></i><span><b>${v}</b> <small>${n ? Math.round(v / n * 100) + "%" : ""}</small></span></div>`).join("")}</div>
+    <p class="p" style="margin-top:12px">Qualified means not signed with another realtor, moving within 6 months and, for buyers, already talking to a lender or paying cash.${med ? ` Typical time to first follow-up: <b>${med < 36e5 ? Math.max(1, Math.round(med / 6e4)) + " minutes" : med < 1728e5 ? Math.round(med / 36e5) + " hours" : Math.round(med / 864e5) + " days"}</b>.` : ""}</p>
+    <h2 class="h">Where they came from</h2><div class="tw"><table><tr><th>Source</th><th>Leads</th><th>Qualified</th><th>Calls</th><th>Clients</th></tr>${Object.entries(src).sort((a, b) => b[1].length - a[1].length).map(([k, a]) => `<tr><td>${esc((SRC.find(s => s[0] === k) || [k, k])[1])}</td><td>${a.length}</td><td>${a.filter(qualified).length}</td><td>${a.filter(l => l.booked_at || l.client_at || l.closed_at).length}</td><td>${a.filter(l => l.client_at || l.closed_at).length}</td></tr>`).join("") || `<tr><td colspan="5">No leads in this range yet.</td></tr>`}</table></div><div style="height:50px"></div>`;
+  $("rg").onchange = e => { view.range = e.target.value; draw(); };
+}
+const WHO = { gate_submit:() => true, results_view:() => true, r_handoff:l => l.furthest && l.furthest.i >= secs(l).length, eval_click:l => ev(l).eval_click, book_click:l => ev(l).book_click, call_click:l => ev(l).call_click, text_click:l => ev(l).text_click, dm_click:l => ev(l).dm_click, sale_click:l => ev(l).sale_click, price_click:l => ev(l).price_click, search_click:l => ev(l).search_click, guide_click:l => ev(l).guide_click, listing_click:l => ev(l).listing_click };
+function tabFunnel(el){
+  el.innerHTML = `<div id="fn" style="padding-bottom:50px"></div>`; if (!window.XPLRFunnel) return;
+  const qs = [["Picked buying, selling or both","Questions"]].concat([2,3,4,5,6,7].map(n => ["Answered question " + n])).map((x, i) => ({ q:i + 1, label:x[0], group:x[1] }));
+  XPLRFunnel.mount($("fn"), { name:"quiz", pin:() => pin, who:e => WHO[e] || null, onPick:(e, t) => who(t, leads.filter(WHO[e]), "Only people who left their details have names, so the funnel count can be higher."),
+    steps:[{ e:"land", label:"Opened the quiz", group:"Arrive" },{ e:"start", label:"Opened the door" }].concat(qs, [{ e:"gate_view", label:"Saw the contact form", group:"Details" },{ e:"gate_submit", label:"Left their details" },{ e:"results_view", label:"Saw their results", group:"Results" },{ e:"r_handoff", label:"Reached the contact box" }]),
+    tiles:[{ label:"Visits", step:"land" },{ label:"Started", step:"start", of:"land" },{ label:"Finished the questions", step:"gate_view", of:"start" },{ label:"Leads", step:"gate_submit", of:"land" }],
+    engagement:{ title:"What they tapped on the results", base:"results_view", items:[["Home value report","eval_click"],["Text","text_click"],["Call","call_click"],["Book a time","book_click"],["Instagram DM","dm_click"],["Homes in an area","sale_click"],["Homes at their price","price_click"],["A listing","listing_click"],["Neighbourhood page","search_click"],["PDF guide","guide_click"]] },
+    breakdowns:[{ title:"By source", key:"src", label:k => (SRC.find(s => s[0] === k) || [k, k])[1], cols:[["Visits","land"],["Started","start"],["Leads","gate_submit"]], rate:["Lead rate","gate_submit","land"] },{ title:"By path", key:"p.path", label:v => PATH[v] || v, cols:[["Started","path"],["Leads","gate_submit"]], rate:["Lead rate","gate_submit","path"] }],
+    note:"Counts are anonymous visits. Yours stop counting once you sign in here. “Both” has one extra question." });
+}
+const SRC = [["instagram","Instagram bio"],["story","Instagram story"],["dm","Instagram DM reply"],["youtube","YouTube"],["tiktok","TikTok"],["facebook","Facebook"],["marketplace","Facebook Marketplace"],["website","Her website"],["email","Email"],["direct","Direct"]];
+function tabLinks(el){
+  const O = /^http/.test(location.origin) ? location.origin : "https://saarah-open-door.netlify.app", u = (s, x) => O + "/?src=" + s + (x || ""), L = (t, d, h) => `<div class="lk"><div><b>${t}</b><span>${d}</span><code>${esc(h.replace(/^https?:\/\//, ""))}</code></div><button class="btn g" data-c="${esc(h)}">Copy</button></div>`;
+  el.innerHTML = `<h2 class="h">Share the quiz</h2><p class="p">Use the link made for each place. That’s how Results shows which one brings you clients.</p>
+    ${L("Instagram bio","The one that stays up.",u("instagram"))}${L("Instagram story","For the link sticker.",u("story"))}${L("DM reply","Send this when someone messages you a keyword.",u("dm"))}${L("YouTube","Video descriptions and pinned comments.",u("youtube"))}${L("TikTok","Bio link.",u("tiktok"))}${L("Facebook","Posts and your page button.",u("facebook"))}${L("Marketplace","Reply to “is this available?”",u("marketplace","&start=buy"))}${L("Your website","For a menu link or a button.",u("website"))}
+    <h2 class="h">Skip straight to one side</h2>${L("Selling only","For “what’s my home worth” posts. Skips the first question.",u("instagram","&start=sell"))}${L("Buying only","For listing and neighbourhood posts.",u("instagram","&start=buy"))}${L("In French","Opens in French. English is one tap away.",u("instagram","&lang=fr"))}
+    <h2 class="h">Your guides</h2>${Object.values(D.guides).map(g => L(g.t, g.p.en, O + "/guides/" + g.f)).join("")}
+    <h2 class="h">Booking and contact</h2>${L("Calendly","Where Book a time goes.",A.book)}${L("Instagram DM","Opens a chat with you.",A.dm)}<div style="height:50px"></div>`;
+  el.querySelectorAll("[data-c]").forEach(b => b.onclick = () => copy(b.dataset.c, "Link copied"));
+}
+async function copy(t, m){ try { await navigator.clipboard.writeText(t); toast(m); } catch (e) { const x = document.createElement("textarea"); x.value = t; document.body.append(x); x.select(); try { document.execCommand("copy"); toast(m); } catch (z) { toast("Couldn’t copy"); } x.remove(); } }
+
+/* ---- one lead ---- */
+const secs = l => l.path === "sell" ? ["Readiness score","First three moves","Their worry","The number","Walk-away calculator","Guide","Reviews","Contact box"] : l.path === "both" ? ["Sell or buy first","Current home","Walk-away calculator","Three areas","Homes at their price","Before we tour","Guide","Reviews","Contact box"] : ["Three areas","Homes at their price","Cost calculator","Before we tour","Guide","Reviews","Contact box"];
+const sees = k => ({ all:"all of Calgary", week:"new this week", new:"new builds" })[k] || area(k) || (D.guides[k] || {}).t || k;
+async function act(id, body){ try { const j = await api(Object.assign({ id }, body)), i = leads.findIndex(x => x.id === id); if (j.deleted) { leads.splice(i, 1); open = null; back ? shut() : sheet.classList.remove("on"); toast("Deleted"); } else leads[i] = j.lead; const y = scrollY; draw(); scrollTo(0, y); if (open === id && !j.deleted) { const p = panel.scrollTop, b = back; lead(id); back = b; panel.scrollTop = p; } } catch (e) { toast(e.message); } }
+function lead(id){
+  const l = leads.find(x => x.id === id); if (!l) return; if (open !== id) arm = false; open = id;
+  const r = res(l), e = ev(l), stop = signed(l), m = script(l), names = k => (l[k] || []).map(sees).join(", "), reads = secs(l), f = l.furthest && l.furthest.i;
+  const J = [["Asked for a home value report", e.eval_click],["Tapped Text", e.text_click],["Tapped Call", e.call_click],["Opened your booking page", e.book_click],["Tapped Instagram DM", e.dm_click],["Looked at homes" + (names("sales") ? ": " + names("sales") : ""), e.sale_click],["Looked at homes at their price", e.price_click],["Read about " + (names("guides") || "a neighbourhood"), e.search_click],["Opened their PDF guide", e.guide_click]];
+  if (l.path === "buy") J.shift();
+  const kv = [l.phone && ["Mobile", `<a href="tel:${esc(String(l.phone).replace(/[^\d+]/g, ""))}">${esc(l.phone)}</a>`], l.email && ["Email", `<a href="mailto:${esc(l.email)}">${esc(l.email)}</a>`], l.reach && ["Prefers", esc(lab("reach", l.reach))], ["Wants to move", esc(lab("when", l.when))], l.mort && ["Mortgage", esc(lab("mort", l.mort))], l.from && ["Moving from", esc(opt("b_from", l.from))], ["Language", l.lang === "fr" ? "French, so reply in French" : "English"], ["Realtor", { no:"Not working with one", talked:"Talked to one, nothing signed", signed:"Signed with another realtor" }[l.agent] || "Didn’t say"], l.source && ["Came from", esc((SRC.find(s => s[0] === l.source) || [0, l.source])[1])]].filter(Boolean);
+  const RS = [r.score && ["Readiness score", r.score + " out of 100"], r.plan && ["Plan", esc(D.plan[r.plan].t.en)], (r.areas || []).length && ["Areas shown", esc(r.areas.map((a, i) => area(a) + " (" + (((D.types[(r.types || [])[i]] || {}).en) || "").replace(/^an? /, "") + ")").join(", ")) + (r.adj ? ". Their budget didn’t fit the home they asked for, so the quiz showed another type." : "")], ["Guide given", esc((r.guides || []).map(g => (D.guides[g] || {}).t).join(", "))]].filter(Boolean);
+  const KV = a => `<div class="kv">${a.map(x => `<span>${x[0]}</span><span>${x[1]}</span>`).join("")}</div>`;
+  panel.innerHTML = `<div class="head"><div><h2>${esc(l.name)}</h2><p>${esc(line(l))}<br>${fmt(l.created_at)}</p></div><button class="x" aria-label="Close">×</button></div>
+  <section>${chips(l)}${stop ? `<div class="stopbox" style="margin-top:14px"><b>Don’t reach out</b>They’ve signed with another realtor, and contacting them could count as soliciting another brokerage’s client. They were told to take their results to their own realtor. If they contact you, check with your broker first.</div>` : heat(l) === "Hot" && why(l).length ? `<p style="margin-top:12px"><b>Why they’re hot:</b> ${esc(why(l).join(", "))}.</p>` : ""}</section>
+  ${stop ? "" : `<section><h3>Where they’re at</h3><div class="steps">${[["booked","Call booked"],["client","Client"],["closed","Deal closed"],["lost","Not going ahead"]].map(([k, t]) => `<button data-a="${k}" aria-pressed="${!!l[k + "_at"]}">${t}${l[k + "_at"] ? `<small>${new Date(l[k + "_at"]).toLocaleDateString("en-CA", { month:"short", day:"numeric" })}</small>` : ""}</button>`).join("")}</div>${l.closed_at ? `<div style="display:flex;gap:8px;margin-top:10px"><input id="dp" inputmode="numeric" placeholder="Sale price of the home" aria-label="Sale price of the home" value="${l.deal_price || ""}"><button class="btn" id="dps">Save</button></div>` : ""}</section>
+  <section><h3>First message${l.lang === "fr" ? ", in French" : ""}</h3>${l.agent === "talked" ? `<p class="p">They’ve talked to a realtor but haven’t signed. Confirm that first.</p>` : ""}${(() => { const n = 1, s = (l.sent || {})[1]; return `<div class="msg ${s ? "sent" : ""}"><div class="mh"><span>${l.lang === "fr" ? "They did the quiz in French" : "Ready to send"}</span><button class="tick ${s ? "y" : ""}" data-n="${n}">${s ? "✓ Sent " + ago(s) : "Mark as sent"}</button></div><p>${esc(m)}</p><div class="acts">${l.phone ? `<a class="btn" data-go="${n}" data-v="text" href="${esc(sms(l, m))}">Text it</a>` : ""}${l.email ? `<a class="btn ${l.phone ? "g" : ""}" data-go="${n}" data-v="email" href="${esc(mail(l, m))}">Email it</a>` : ""}<button class="btn g" data-cp="${n}">Copy</button></div></div>`; })()}
+  <p style="margin:14px 0 8px">How did you reach them?</p><div class="via">${[["text","Text"],["call","Call"],["email","Email"],["dm","Instagram DM"]].map(([k, t]) => `<button data-via="${k}" aria-pressed="${(l.followed_via || []).includes(k)}">${t}</button>`).join("")}</div></section>`}
+  <section><h3>Contact</h3>${KV(kv)}</section>
+  <section><h3>Notes</h3><textarea id="nt" rows="3" placeholder="Anything worth remembering">${esc(l.note || "")}</textarea><div class="acts"><button class="btn g" id="ns">Save note</button></div></section>
+  <section><h3>What they did on their results</h3><ul class="jn">${J.map(j => `<li class="${j[1] ? "y" : ""}"><span>${esc(j[0])}</span><span>${j[1] ? ago(j[1]) : "No"}</span></li>`).join("")}<li><span>Furthest they read</span><span>${f ? esc(reads[Math.min(f, reads.length) - 1]) + ` (${Math.min(f, reads.length)} of ${reads.length})` : "Not tracked yet"}</span></li></ul></section>
+  <section><h3>What the quiz told them</h3>${KV(RS)}</section>
+  <section><h3>Every answer</h3>${(l.answers || []).map(a => `<div class="qa"><span>${esc(a.q)}</span>${esc(a.a)}</div>`).join("")}</section>
+  <section><button class="btn del" id="dl">${arm ? "Tap again to delete for good" : "Delete this lead"}</button></section>`;
+  sheet.classList.add("on"); panel.querySelector(".x").onclick = shut;
+  const all = (s, fn) => panel.querySelectorAll(s).forEach(fn);
+  all("[data-a]", b => b.onclick = () => act(id, { action:b.dataset.a, on:!l[b.dataset.a + "_at"] }));
+  all("[data-n]", b => b.onclick = () => act(id, { action:"sent", n:+b.dataset.n, on:!(l.sent || {})[b.dataset.n] }));
+  all("[data-go]", b => b.onclick = () => setTimeout(() => act(id, { action:"sent", n:+b.dataset.go, on:true, via:b.dataset.v }), 600));
+  all("[data-cp]", b => b.onclick = () => copy(m, "Message copied"));
+  all("[data-via]", b => b.onclick = () => { const v = new Set(l.followed_via || []); v.has(b.dataset.via) ? v.delete(b.dataset.via) : v.add(b.dataset.via); act(id, { action:"followed", on:v.size > 0 || Object.keys(l.sent || {}).length > 0, via:[...v] }); });
+  if ($("dps")) $("dps").onclick = () => act(id, { action:"deal", price:$("dp").value.replace(/[^\d.]/g, "") }).then(() => toast("Saved"));
+  $("ns").onclick = () => act(id, { action:"note", text:$("nt").value }).then(() => toast("Note saved"));
+  $("dl").onclick = () => { if (arm) { arm = false; act(id, { action:"delete" }); } else { arm = true; $("dl").textContent = "Tap again to delete for good"; } };
+}
+function csv(){
+  const H = ["created","name","phone","email","language","path","heat","stage","tags","wants_to_move","mortgage","moving_from","realtor","areas","score","source","followed_up","followed_by","call_booked","client","closed","sale_price","note"], c = v => { let s = String(v == null ? "" : v); if (/^[=+@\-\t]/.test(s) && !/^\+?[\d\s().-]+$/.test(s)) s = "'" + s; return `"${s.replace(/"/g, '""')}"`; };
+  const R = leads.filter(pass).map(l => [l.created_at, l.name, l.phone, l.email, l.lang, PATH[l.path], heat(l), STAGE[stage(l)][0], tags(l).join("; "), lab("when", l.when), l.mort ? lab("mort", l.mort) : "", opt("b_from", l.from), l.agent, (res(l).areas || []).map(area).join("; "), res(l).score, l.source, l.followed_at, (l.followed_via || []).join("; "), l.booked_at, l.client_at, l.closed_at, l.deal_price, l.note]);
+  const b = document.createElement("a"); b.href = URL.createObjectURL(new Blob(["\ufeff" + [H].concat(R).map(r => r.map(c).join(",")).join("\n")], { type:"text/csv" })); b.download = "saarah-leads.csv"; b.click(); toast("Exported");
+}
+if (pin) load().catch(() => { pin = ""; login(); }); else login();
+})();
+</script>
+</body>
+</html>

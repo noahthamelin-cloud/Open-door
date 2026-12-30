@@ -1,0 +1,6 @@
+{
+  "name": "saarah-open-door-quiz",
+  "private": true,
+  "description": "Saarah Hanney-Kampos · The Open Door quiz, English and French (XPLR Systems Realtor Home Match)",
+  "dependencies": { "@netlify/blobs": "^8.0.0" }
+}
