@@ -4,7 +4,7 @@ XPLR Realtor Home Match, built from the Holly Walker engine.
 
 ## Deploy
 1. Netlify: new site from this folder (through GitHub, so the functions install). No build command, publish directory `.`
-2. Name the site `saarah-open-door`. If you use another address, change `og:image` in index.html to match.
+2. Name the site `saarah-opendoor`. If you use another address, change `og:image` in index.html to match.
 3. Environment variables: `ADMIN_PIN` (pick one, never put it in the code) and `SITE_SLUG` = `saarah-hanney-kampos`
 4. Quiz at `/`, admin at `/admin`, privacy at `/privacy/`. French link: `/?lang=fr`. Track a source with `?src=instagram`.
 5. Do one full quiz in each language and check both leads in /admin.
@@ -23,7 +23,8 @@ Leads (follow-up list, tappable counts, filters, CSV), Clients (call booked, cli
 
 ## Where things are
 - Words, questions, areas, benchmarks: `data.js`. Matching, score, tags, calculators: `app.js`. Guides: `/guides/`.
-- Listings: `listings` in data.js is empty on purpose. The field list is in the comment above it. Cards appear by themselves once homes are added.
+- Listings: `listings` in data.js is empty on purpose. The field list is in the comment above it. Photos go in `assets/img/listings/`. Cards appear by themselves once homes are added, and set `listingsAsOf` to the date you checked them.
+- Homes open inside the quiz. "I’m interested" saves the home on the lead, makes them Hot, rewrites the first message and sends an email alert. The "send me homes" buttons save what they asked for. Nothing in the results links to an MLS search.
 
 ## Tags
 Hot, Warm or Nurture (or Has an agent), then Buyer, Seller or Double, Needs lender, New build, Relocator, FR.
